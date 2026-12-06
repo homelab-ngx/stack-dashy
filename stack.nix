@@ -75,7 +75,7 @@ let
       touch "$marker"
     elif [ -e "$marker" ]; then
       edit 'del(.appConfig.auth.enableOidc) | del(.appConfig.auth.oidc)
-        | (if (.appConfig.auth // {}) == {} then del(.appConfig.auth) else . end)'
+        | (if (.appConfig.auth | length) == 0 then del(.appConfig.auth) else . end)'
       rm -f "$marker"
       echo "OIDC sign-in taken out of conf.yml"
     fi
