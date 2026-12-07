@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 13,
   "name": "dashy",
   "nixpkgs": "nixos-unstable",
   "icon": "dashy",
@@ -29,6 +29,6 @@
     "http": { "port": 4000, "path": "/healthz" }
   },
   "services": [
-    { "unit": "dashy.service", "icon": "dashy" }
+    { "unit": "dashy.service", "icon": "dashy", "package": "dashy-ui" }
   ]
 }
