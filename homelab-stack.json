@@ -1,9 +1,18 @@
 {
   "$schema": "https://homelab-ngx.com/schema/stack-1.json",
-  "version": "1.0",
+  "version": "1.1",
   "name": "dashy",
+  "description": "Dashy personal dashboard for links, status checks and widgets.",
   "nixpkgs": "nixos-unstable",
-  "services": [{ "unit": "dashy.service", "package": "dashy-ui" }],
+  "services": [
+    {
+      "unit": "dashy.service",
+      "label": "Dashy",
+      "description": "Self-hosted personal dashboard with status checks, widgets, themes and a web editor.",
+      "upstream": "https://dashy.to",
+      "package": "dashy-ui"
+    }
+  ],
   "grants": {
     "routes": [{ "host": "dashy", "port": 4000 }]
   },
