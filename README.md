@@ -134,6 +134,12 @@ To restore, or to move an existing install in:
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Dashy personal dashboard for links, status checks and widgets.
+
+## Services
+
+- [Dashy](https://dashy.to) (`dashy.service`): Self-hosted personal dashboard with status checks, widgets, themes and a web editor.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -161,7 +167,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `dashy.service` is active.
 - Port 4000 answers at `/healthz`.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
